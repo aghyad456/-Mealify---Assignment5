@@ -1,0 +1,220 @@
+/* sm */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+
+  .bar {
+    display: block;
+  }
+  .home .home-content {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    padding: 20px;
+    gap: 30px;
+  }
+  .home .home-content .home-left{
+    order: 1;
+  }
+  .home .home-content .home-right{
+    order: -1;
+  }
+ 
+  .home .home-content .home-left,
+  .home .home-content .home-right {
+    width: 100%;
+    text-align: center;
+  }
+  .home-right .home-img{
+  width:100%;
+}
+
+  .home-left h2 {
+    font-size: 55px;
+    font-weight: 700;
+    line-height: 1.2;
+    max-width: 90% ;
+    text-align: center;
+    margin: auto;
+    word-break: keep-all;
+    white-space: normal
+  }
+
+  .home-left p {
+    font-size: 15px;
+    line-height: 1.6;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .button-home {
+    flex-direction: row;
+    gap: 25px;
+    width: 100%;
+    margin: 5px 5px 5px 5px;
+  }
+
+  .button-home a {
+    width: 100%;
+    max-width: 250px;
+    justify-content: center;
+  }
+  .button-home .btn-one{
+      border-radius: 20px 20px 20px 20px;
+  }
+  .btn-two {
+    justify-content: center;
+  }
+
+  .play-icon {
+    margin: 0 auto;
+  }
+  .chef-cards .card{
+    flex-basis: 100%;
+  }
+    .card-gallery-content {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .column {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .cover {
+    width: 100%;
+  }
+  .contact-content {
+    width: 95%;
+  }
+
+  .map-container {
+    height: 250px;
+  }
+
+  .detail-content {
+    flex: 0 0 100%;
+  }
+
+  .contact-input {
+    width: 100% ;
+    float: none ;
+    margin-right: 0 ;
+  }
+
+  .contact-textarea {
+    height: 150px;
+  }
+
+   .footer-content {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .footer-column1 {
+    order: 1;
+  }
+
+  .footer-column3 {
+    order: 2;
+  }
+
+  .footer-column2 {
+    order: 3;
+  }
+
+  .get-in-touch {
+    margin: 0;
+  }
+
+  .footer-column2 form {
+    flex-direction: column;
+  }
+
+
+
+}
+
+@media screen and (min-width: 768px) and (max-width: 990px) {
+  .chef-cards .card{
+    flex-basis: 50%;
+  }
+  .card-gallery-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .card-gallery-content .column {
+    display: contents; 
+  }
+
+  .card-gallery-content .column img {
+    width: 100%;
+    display: block;
+  }
+
+.card-gallery-content img:nth-child(2),
+.card-gallery-content img:nth-child(4),
+.card-gallery-content img:nth-child(1),
+.card-gallery-content img:nth-child(3) {
+  grid-column: 1;
+}
+
+.card-gallery-content img:nth-child(5),
+.card-gallery-content img:nth-child(6),
+.card-gallery-content img:nth-child(7) {
+  grid-column: 2;
+}
+.contact-content {
+    width: 90%;
+  }
+
+  .detail-content {
+    flex: 0 0 100%;
+  }
+
+  .contact-input.left,
+  .contact-input.right {
+    width: 48%;
+    float: left;
+    margin-right: 4%;
+  }
+
+  .contact-input.right {
+    margin-right: 0;
+  }
+
+  .contact-input.full {
+    width: 100%;
+    float: none;
+  }
+
+  .contact-textarea {
+    height: 180px;
+  }
+   .footer-content {
+    flex-wrap: wrap;
+  }
+
+  .footer-column1 {
+    order: 1;
+    width: 100%;
+  }
+
+  .footer-column3 {
+    order: 2;
+    width: 100%;
+  }
+
+  .footer-column2 {
+    order: 3;
+    width: 100%;
+  }
+
+  .get-in-touch {
+    margin: 0; 
+  }
+}
